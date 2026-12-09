@@ -1,0 +1,3 @@
+Revision,OrderNumber,LineNumber,POLineId,Quantity,Price,CurrencyCode
+0,PO-SYN-100,1,9101,100,80.00,ZAR
+1,PO-SYN-100,1,9101,100,90.00,ZAR
