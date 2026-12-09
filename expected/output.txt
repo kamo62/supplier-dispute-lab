@@ -1,0 +1,5 @@
+PO PO-SYN-100 line 1 revisions: 0 @ R80.00 -> 1 @ R90.00.
+Receiving history: 100 units received; latest receipt 7002 has 40 units.
+Invoice line 3301: 40 units @ R100.00; current PO price is R90.00.
+Price variance for review: R400.00 (40 units x R10.00).
+Action: review only; no PO, receipt, or invoice record changed.

@@ -1,0 +1,2 @@
+InvoiceId,InvoiceLineId,LineNumber,PurchaseOrderNumber,PurchaseOrderLineNumber,Quantity,UnitPrice,RcvTransactionId
+8001,3301,1,PO-SYN-100,1,40,100.00,7002

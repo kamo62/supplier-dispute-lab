@@ -1,0 +1,3 @@
+TransactionId,TransactionTypeCode,TransactionDate,PONumber,POLineNumber,Quantity
+7001,RECEIVE,2026-11-03,PO-SYN-100,1,60
+7002,RECEIVE,2026-11-10,PO-SYN-100,1,40
